@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>ShopEasy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🛒 ShopEasy</h1>
+    <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+</header>
+
+<h2 class="title">Our Products</h2>
+
+<div class="products">
+
+    <div class="card">
+        <img src="https://via.placeholder.com/150">
+        <h3>T-Shirt</h3>
+        <p>₹500</p>
+        <button onclick="addToCart('T-Shirt', 500)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/150">
+        <h3>Shoes</h3>
+        <p>₹1500</p>
+        <button onclick="addToCart('Shoes', 1500)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/150">
+        <h3>Watch</h3>
+        <p>₹2000</p>
+        <button onclick="addToCart('Watch', 2000)">Add to Cart</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
